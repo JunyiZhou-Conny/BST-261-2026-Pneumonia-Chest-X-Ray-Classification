@@ -1,0 +1,7 @@
+__pycache__/
+data
+submissions/
+run.log
+*.plan.md
+results.tsv
+program.md
